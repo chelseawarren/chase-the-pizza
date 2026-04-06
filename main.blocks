@@ -1,0 +1,52 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="LVf;gz[z2Jpp;v]CyBJQ">mySprite</variable><variable id="ibC2fZVhI:W`49,1H($:">mySprite2</variable><variable id="{0f:E:c)CHm/Rs!0C4%u">mySprite3</variable><variable id="4|.1zNh0Si`41w8;aIg_">pizza</variable><variable type="KIND_SpriteKind" id=",@mOzHYs#{:LFV_Or:|a">Player</variable><variable type="KIND_SpriteKind" id="BL5k[,/$t3A{/$EBk=U2">Projectile</variable><variable type="KIND_SpriteKind" id="(wQkvy5]:^IK?xJ2~)F%">Food</variable><variable type="KIND_SpriteKind" id="JP-Ks%*5}xpk$NfS)6d=">Enemy</variable></variables><block type="pxt-on-start" id="bDD_pI}N?M~qVU0#BzfN" x="0" y="0"><statement name="HANDLER"><block type="gamesetbackgroundcolor" id="TuyBQ6*Giitkpy}uD~Cx"><value name="color"><shadow type="colorindexpicker" id="a=7Sz5=}5uXC(zK:Bpu;"><field name="index">10</field></shadow></value><next><block type="variables_set" id="JG0mG+Y[Q^0NC_njQRV|"><field name="VAR" id="{0f:E:c)CHm/Rs!0C4%u">mySprite3</field><value name="VALUE"><shadow type="math_number" id="A?|CG5TTY=Ik:#B.H8O2"><field name="NUM">0</field></shadow><block type="spritescreate" id="^CRec|*iziNJyS;D~7yR"><value name="img"><shadow type="screen_image_picker" id="pl#-:M`l:Z|Xjq-M]ZV:"><field name="img">img`
+. . . . f f f f f f f f . . . . 
+. . f f 5 5 5 5 5 5 5 5 f f . . 
+. f 5 5 5 5 5 5 5 5 5 5 5 5 f . 
+. f 5 5 5 5 5 5 5 5 5 5 5 5 f . 
+f 5 5 5 5 5 5 5 5 5 5 5 5 5 5 f 
+f 5 5 5 f 5 5 5 5 5 f 5 5 5 5 f 
+f 5 5 5 f f 5 5 5 5 f f 5 5 5 f 
+f 5 5 5 5 5 5 5 5 5 5 5 5 5 5 f 
+f 5 5 5 5 5 5 5 5 5 5 5 5 5 5 f 
+f 5 5 f f f f f f f f f f 5 5 f 
+f 5 5 5 f 2 2 2 2 2 2 f 5 5 5 f 
+f 5 5 5 5 f 2 2 2 2 f 5 5 5 5 f 
+. f 5 5 5 5 f f f f 5 5 5 5 f . 
+. f 5 5 5 5 5 5 5 5 5 5 5 5 f . 
+. . f f 5 5 5 5 5 5 5 5 f f . . 
+. . . f f f f f f f f f f . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="QVetEwG[GYj!rUgk;C37"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id="cZ{k*kS_S3O`/-%Tpu+k"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="fq].bIHWXap!L0[47zK%"><field name="VAR" id="{0f:E:c)CHm/Rs!0C4%u">mySprite3</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="LcROmVORfiWmU,#fnwK6"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="~II10,-%SB5|a6VPUC7Y"><field name="speed">100</field></shadow></value><next><block type="variables_set" id="DAjy4:pz,8WUoM1q$O;C"><field name="VAR" id="4|.1zNh0Si`41w8;aIg_">pizza</field><value name="VALUE"><shadow type="math_number" id="lKvTbCH`2t2Y/%bKeaeZ"><field name="NUM">0</field></shadow><block type="spritescreate" id="5Dq/=d^ve.x2M-p?@]v^"><value name="img"><shadow type="screen_image_picker" id="i5eMzOn^~%7_C7_MR0`?"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow><block type="screen_image_picker" id="Q@a%S4XSB0Ed(M@%/_94"><field name="img">img`
+. . . . . . b b b b . . . . . . 
+. . . . . . b 4 4 4 b . . . . . 
+. . . . . . b b 4 4 4 b . . . . 
+. . . . . b 4 b b b 4 4 b . . . 
+. . . . b d 5 5 5 4 b 4 4 b . . 
+. . . . b 3 2 3 5 5 4 e 4 4 b . 
+. . . b d 2 2 2 5 7 5 4 e 4 4 e 
+. . . b 5 3 2 3 5 5 5 5 e e e e 
+. . b d 7 5 5 5 3 2 3 5 5 e e e 
+. . b 5 5 5 5 5 2 2 2 5 5 d e e 
+. b 3 2 3 5 7 5 3 2 3 5 d d e 4 
+. b 2 2 2 5 5 5 5 5 5 d d e 4 . 
+b d 3 2 d 5 5 5 d d d 4 4 . . . 
+b 5 5 5 5 d d 4 4 4 4 . . . . . 
+4 d d d 4 4 4 . . . . . . . . . 
+4 4 4 4 . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></block></value><value name="kind"><shadow type="spritekind" id="@k[]%s}5.~4ienqrOv2t"><field name="MEMBER">Food</field></shadow></value></block></value></block></next></block></next></block></next></block></statement></block><block type="spritesoverlap" id="d]%tPlnG1m+(/S]`/+2t" x="-2" y="309"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="NUFTBmK2X87QZa+D/.zJ" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="%7BnsQ6?WpB{2-I3Q@K]"><field name="MEMBER">Player</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="LvJ^^0kB^#%oi~g#DH1J" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="X+2M3{3Lm]|R.oVqV`=@"><field name="MEMBER">Food</field></shadow></value><statement name="HANDLER"><block type="hudChangeScoreBy" id="n;$FLb=qfOk!SS_[G#SV"><value name="value"><shadow type="math_number" id="seda/`bGcr]KD$76.]##"><field name="NUM">1</field></shadow></value><next><block type="spritesetpos" id="Cx]!c@+d9t.U;*?za?RL"><value name="sprite"><block type="variables_get" id="g5Z{R24t$U!0xx]b%?aS"><field name="VAR" id="4|.1zNh0Si`41w8;aIg_">pizza</field></block></value><value name="x"><shadow type="positionPicker" id="z};YQQ@Pq}pO-t=^7%a1"><field name="index">0</field></shadow><block type="device_random" id="Wftf)bYDPKVOi]JAJEu-"><value name="min"><shadow type="math_number" id="fPLz2J*e2PcnNkgY{pK8"><field name="NUM">0</field></shadow></value><value name="limit"><block type="scenescreenwidth" id="y^oxxD841f4:L%RH+G:U"></block></value></block></value><value name="y"><shadow type="positionPicker" id="mKjf-w4Q87`QiePkmpXy"><field name="index">0</field></shadow><block type="device_random" id="@}:Yy~0,rB:OrZpk4n%F"><value name="min"><shadow type="math_number" id="X]g:L]92{RiYUa(+yGL0"><field name="NUM">0</field></shadow></value><value name="limit"><block type="scenescreenheight" id="%xwd#tS5T*UfJCut;bZv"></block></value></block></value><next><block type="gamecountdown" id="{Xq+d#v/kPf!Ez*6RuQB"><value name="duration"><shadow type="math_number" id="t)tRJ7B|[f;qy?4!Z)oo"><field name="NUM">10</field></shadow></value></block></next></block></next></block></statement></block></xml>
